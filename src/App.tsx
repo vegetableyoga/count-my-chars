@@ -115,9 +115,12 @@ export default function App() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-800 p-6 md:p-10">
       <header className="max-w-6xl mx-auto mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900">Count My Chars</h1>
-          <p className="text-sm text-slate-500">SNS準拠 文字数チェッカー & スレッド分割</p>
+        <div className="flex items-center gap-3">
+          <img src="/logo.svg" alt="Count My Chars Logo" className="w-10 h-10 object-contain" />
+          <div>
+            <h1 className="text-2xl font-bold tracking-tight text-slate-900">Count My Chars</h1>
+            <p className="text-sm text-slate-500">SNS準拠 文字数チェッカー & スレッド分割</p>
+          </div>
         </div>
 
         <div className="flex items-center gap-3">
